@@ -1,0 +1,16 @@
+*** SIGUSR2 not implemented, signal based restart unavailable!
+*** SIGUSR1 not implemented, signal based restart unavailable!
+*** SIGHUP not implemented, signal based logs reopening unavailable!
+Puma starting in single mode...
+* Puma version: 6.6.0 ("Return to Forever")
+* Ruby version: ruby 3.4.2 (2025-02-15 revision d2930f8e7a) +PRISM [x64-mingw-ucrt]
+*  Min threads: 3
+*  Max threads: 3
+*  Environment: development
+*          PID: 9852
+* Listening on http://0.0.0.0:3000
+Use Ctrl-C to stop
+- Gracefully stopping, waiting for requests to finish
+=== puma shutdown: 2025-03-06 03:19:13 +0300 ===
+- Goodbye!
+Terminate batch job (Y/N)? 
